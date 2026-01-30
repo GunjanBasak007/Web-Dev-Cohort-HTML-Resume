@@ -20,4 +20,7 @@ The main goal of this project is to strengthen core web development fundamentals
   - No CSS or JavaScript used (as per assignment requirements)
 
   -------------------------------------------------------------------------------------
-  
+  ## 📄 Resume Preview
+
+![HTML Resume Preview](screenshots/resume.png)
+
